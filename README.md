@@ -23,7 +23,7 @@ MVC Architecture:
 - DAO → Database handling
 
 ## 📸 Screenshots
-(Add screenshots here)
+
 
 ## ⚙️ How to Run
 1. Import project in Eclipse
