@@ -1,0 +1,7 @@
+.metadata/
+Servers/
+build/
+*.class
+.settings/
+.project
+.classpath
